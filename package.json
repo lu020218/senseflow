@@ -1,0 +1,12 @@
+﻿{
+  "name": "senseflow",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test:smoke": "node test/smoke.js",
+    "test": "npm run test:smoke"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.3.0"
+  }
+}
